@@ -44,6 +44,8 @@ export default function BrowserWindow({ onClose, onMinimize, icon }: BrowserWind
     { name: 'GitHub', url: 'https://github.com/biagio-scaglia', isExternal: true },
     { name: 'Mozilla', url: 'https://www.mozilla.org', isExternal: false },
     { name: 'LinkedIn', url: 'https://www.linkedin.com/in/biagio-scaglia/', isExternal: true },
+    { name: 'Fiverr', url: 'https://www.fiverr.com/biagio_scaglia', isExternal: true },
+    { name: 'PayPal', url: 'https://paypal.me/BiagioScaglia', isExternal: true },
   ]
 
   return (

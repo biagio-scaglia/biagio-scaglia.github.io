@@ -273,6 +273,8 @@ Questo progetto è privato. Tutti i diritti riservati.
 - 💼 LinkedIn: [Biagio Scaglia](https://www.linkedin.com/in/biagio-scaglia)
 - 🌐 Portfolio: [biagio-scaglia.github.io](https://biagio-scaglia.github.io/)
 - 🐙 GitHub: [@biagio-scaglia](https://github.com/biagio-scaglia)
+- 🟢 Fiverr: [@biagio_scaglia](https://www.fiverr.com/biagio_scaglia)
+- 💙 Donazioni: [paypal.me/BiagioScaglia](https://paypal.me/BiagioScaglia)
 
 ## 🔑 Keywords
 

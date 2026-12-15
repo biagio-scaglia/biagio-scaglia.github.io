@@ -46,6 +46,8 @@ Full Stack & Mobile Developer and UX/UI Designer based in Bari/Modugno, Italy. S
 - [Portfolio Website](https://biagio-scaglia.github.io/) - The live interactive Windows 7 Portfolio OS simulation.
 - [GitHub Profile](https://github.com/biagio-scaglia) - Developer's GitHub repository and contributions.
 - [LinkedIn Profile](https://www.linkedin.com/in/biagio-scaglia) - Developer's professional networking profile.
+- [Fiverr](https://www.fiverr.com/biagio_scaglia) - Hire Biagio for freelance work.
+- [PayPal donations](https://paypal.me/BiagioScaglia) - Support Biagio's open source work.
 
 ## Featured Open Source Projects & Repositories
 

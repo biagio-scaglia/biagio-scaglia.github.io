@@ -22,6 +22,8 @@ export default function PersonalInfo() {
     { label: 'Email', value: 'biagio.scaglia01@gmail.com', link: 'mailto:biagio.scaglia01@gmail.com', icon: 'fa-envelope', color: '#e53e3e' },
     { label: 'LinkedIn', value: 'Biagio Scaglia', link: 'https://linkedin.com/in/biagio-scaglia', icon: 'fa-linkedin-in', color: '#0077b5', isBrand: true },
     { label: 'WhatsApp', value: 'Chat su WhatsApp', link: 'https://wa.me/393513150134', icon: 'fa-whatsapp', color: '#25d366', isBrand: true },
+    { label: 'Fiverr', value: '@biagio_scaglia', link: 'https://www.fiverr.com/biagio_scaglia', icon: 'fa-briefcase', color: '#1dbf73' },
+    { label: 'Donazioni', value: 'paypal.me/BiagioScaglia', link: 'https://paypal.me/BiagioScaglia', icon: 'fa-paypal', color: '#003087', isBrand: true },
   ]
 
   return (
